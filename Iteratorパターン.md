@@ -13,3 +13,6 @@ public interface Iterator{
     public abstract object Next();
 }
 ```
+
+## 参考
+[https://qiita.com/shoheiyokoyama/items/3f42d0057d9d5a861039]
