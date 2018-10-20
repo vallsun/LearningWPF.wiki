@@ -15,4 +15,6 @@ public interface Iterator{
 ```
 
 ## 参考
-[https://qiita.com/shoheiyokoyama/items/3f42d0057d9d5a861039]
+[https://qiita.com/shoheiyokoyama/items/3f42d0057d9d5a861039][1]
+
+[1]:https://qiita.com/shoheiyokoyama/items/3f42d0057d9d5a861039
