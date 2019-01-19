@@ -12,6 +12,7 @@ Hyperlinkコントロール特有のプロパティではないが、Hyperlink�
 * RequestNavigate  
 クリック時のイベント。クリック時の処理メソッドをイベントハンドラとして設定する。
 ## 実装例
+* XAML  
 ```
 <Hyperlink Name="hyperlink"
 	   NavigateUri="https://github.com/vallsun/LearningWPF/"
@@ -19,4 +20,12 @@ Hyperlinkコントロール特有のプロパティではないが、Hyperlink�
 	   RequestNavigate="hyperlink_RequestNavigate">
 	   (GitHub) vallsun/LearningWPF/
 </Hyperlink>
+```
+* C#  
+```
+        private void hyperlink_RequestNavigate(object sender, RequestNavigateEventArgs e)
+        {
+            System.Diagnostics.Process.Start(e.Uri.AbsoluteUri);
+            e.Handled = true;
+        }
 ```
