@@ -1,0 +1,22 @@
+## 用途
+一般的なハイパーリンク。  
+webページなど、他の場所に存在する情報にユーザを導くために使用する。
+## プロパティ（重要なもの）
+* NavigateUri  
+リンク先のアドレス。
+* ToolTip  
+Hyperlinkコントロール特有のプロパティではないが、Hyperlinkをクリックする前にどこへ誘導されるかを示すほうがユーザビリティが高い。
+（クリックしてみないとわからないのは怖い。）  
+前述のNavigateUriプロパティをバインドして、マウスオーバー時にリンク先を表示する。
+## イベント
+* RequestNavigate  
+クリック時のイベント。クリック時の処理メソッドをイベントハンドラとして設定する。
+## 実装例
+```
+<Hyperlink Name="hyperlink"
+	   NavigateUri="https://github.com/vallsun/LearningWPF/"
+	   ToolTip="{Binding ElementName=hyperlink, Path=NavigateUri}"
+	   RequestNavigate="hyperlink_RequestNavigate">
+	   (GitHub) vallsun/LearningWPF/
+</Hyperlink>
+```
