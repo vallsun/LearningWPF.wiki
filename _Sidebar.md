@@ -6,7 +6,7 @@
 * Panel
 * Style
 * Template
-* Control
+* [[Control]]
 
 ## C#
 * [[インターフェース]]
