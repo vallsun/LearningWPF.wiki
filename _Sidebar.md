@@ -21,6 +21,10 @@
 * ドメイン駆動設計
 * MVVM
 
+## 開発環境
+* VisualStudio
+* [[ReSharper]]
+
 ## その他
 * [[TODOリスト]]
 
