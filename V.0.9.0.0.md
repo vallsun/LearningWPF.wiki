@@ -1,6 +1,11 @@
 DevelopmentSupportツールのβ版としての初回リリースです。
 下記の機能が搭載されています。
 
+
+## 取得パス
+* [0.9.0.0][0900]
+[0900]:https://github.com/vallsun/LearningWPF/tree/master/ReleaseTool/DevelopmentSupportTool/0.9.0.0
+
 ## 機能一覧
 * ショートカットリンク一覧
   * ドラッグ&ドロップにより、ファイル（.link、.url含む）またはフォルダのショートカット一覧を作成できます。
