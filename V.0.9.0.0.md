@@ -5,6 +5,13 @@ DevelopmentSupportツールのβ版としての初回リリースです。
 ## 取得パス
 https://github.com/vallsun/LearningWPF/tree/master/ReleaseTool/DevelopmentSupportTool/0.9.0.0
 
+## インストール方法
+インストーラはありません。取得パスのファイル一式を任意のフォルダに格納してください。
+## アンインストール方法
+ファイル一式を削除してください。
+## 起動方法
+DevelopmentSupportTool.exeを実行してください。  
+
 ## 機能一覧
 * ショートカットリンク一覧
   * ドラッグ&ドロップにより、ファイル（.link、.url含む）またはフォルダのショートカット一覧を作成できます。
