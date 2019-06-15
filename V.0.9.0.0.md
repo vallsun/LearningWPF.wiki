@@ -6,9 +6,9 @@ DevelopmentSupportツールのβ版としての初回リリースです。
 https://github.com/vallsun/LearningWPF/tree/master/ReleaseTool/DevelopmentSupportTool/0.9.0.0
 
 ## インストール方法
-インストーラはありません。取得パスのファイル一式を任意のフォルダに格納してください。
+インストーラはありません。取得パスの圧縮ファイルを展開して任意のフォルダに格納してください。
 ## アンインストール方法
-ファイル一式を削除してください。
+格納したファイル一式を削除してください。
 ## 起動方法
 DevelopmentSupportTool.exeを実行してください。  
 
