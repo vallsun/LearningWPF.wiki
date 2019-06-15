@@ -3,8 +3,7 @@ DevelopmentSupportツールのβ版としての初回リリースです。
 
 
 ## 取得パス
-* [0.9.0.0][AAA]
-[AAA]:https://github.com/vallsun/LearningWPF/tree/master/ReleaseTool/DevelopmentSupportTool/0.9.0.0
+https://github.com/vallsun/LearningWPF/tree/master/ReleaseTool/DevelopmentSupportTool/0.9.0.0
 
 ## 機能一覧
 * ショートカットリンク一覧
