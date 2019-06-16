@@ -1,7 +1,7 @@
 # 目次
 ## [[Home]]
 
-## [[Release note]]
+## [[Release Notes]]
 
 ## WPF
 * バインド
