@@ -15,5 +15,5 @@ Proxy(代理人)が可能な限り処理を肩代わりし、必要な処理だ�
 ## 類似パターン
 * Adapterパターン  
 Adapterは、インターフェースの差異を埋める。Proxyはインターフェースは同じ。
-* Decoratorパターン
+* Decoratorパターン  
 目的の差異。Decoratorは新機能の追加。Proxyは本体へのアクセスを軽減する。
