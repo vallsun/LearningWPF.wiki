@@ -14,7 +14,7 @@ Proxy(代理人)が可能な限り処理を肩代わりし、必要な処理だ�
 
 ## クラス図
 ![Proxy](https://github.com/vallsun/LearningWPF.wiki.git/Images/DesignPattern/Proxy.png "Proxy")
-
+![](https://github.com/vallsun/LearningWPF.wiki.git/Images/DesignPattern/Proxy.png)
 ## 類似パターン
 * Adapterパターン  
 Adapterは、インターフェースの差異を埋める。Proxyはインターフェースは同じ。
