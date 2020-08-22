@@ -36,6 +36,12 @@ MediaElementのメディア ソースを取得または設定します。
 ## イベント
 
 ## ノウハウ
-
+* MediaElementクラスはMediaPlayerクラスのラッパー  
+どちらのクラスもできることは同じだが、MediaElementはGUIもデザインしたいときに使用する。
+* どんなファイルが再生できるのか  
+現時点で不明。SourceプロパティにテキストファイルのUriインスタンスを設定しても特にエラーは発生しない。
+MediaElementクラスは、SourceプロパティにUriインスタンスを設定した際にファイルが開かれるため、なんでも開くのではないか、という予想。
+HasVideoプロパティやHasAudioプロパティの値で再生可否を判定するのがよさそう。
 ## リファレンス
-https://docs.microsoft.com/ja-jp/dotnet/api/system.windows.controls.mediaelement?view=netcore-3.1
+https://docs.microsoft.com/ja-jp/dotnet/api/system.windows.controls.mediaelement?view=netcore-3.1  
+https://docs.microsoft.com/ja-jp/dotnet/framework/wpf/graphics-multimedia/multimedia-overview
